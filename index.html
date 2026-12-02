@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101116">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://www.rockstargames.com data:; connect-src 'none'; font-src 'self'; media-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' https://www.rockstargames.com data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; font-src 'self'; media-src 'none'; upgrade-insecure-requests">
 <meta name="description" content="Фан-сайт Grand Theft Auto VI — Вайс-Сити, Леонида, Джейсон и Люсия. Новости, галерея и официальная информация Rockstar Games.">
-<title>GTA VI — Leonida Stories | Версия 6</title>
+<title>GTA VI — Leonida Archive | Версия 8</title>
 <link rel="stylesheet" href="styles.css">
 
 </head>
@@ -21,7 +21,7 @@
   <nav id="nav">
    <a href="#world">Мир</a><a href="#characters">Персонажи</a><a href="#gallery">Галерея</a><a href="#facts">Факты</a>
   </nav>
-  <button class="menu" id="menu" aria-label="Открыть меню">Меню</button>
+  <div class="nav-actions"><button class="account-btn" id="accountBtn" type="button">Войти / Профиль</button><button class="menu" id="menu" aria-label="Открыть меню">Меню</button></div>
  </div>
 </header>
 <main id="top">
@@ -105,15 +105,87 @@
   </div>
  </section>
 
+
+ <section id="profilePage" class="profile-page" hidden>
+  <div class="wrap">
+   <div class="profile-banner">
+    <div class="profile-banner-shade"></div>
+    <div class="profile-banner-title"><div class="kicker">LEONIDA ARCHIVE · PERSONAL SPACE</div><h2>Мой профиль</h2><p>Твоя личная страница в мире Леониды</p></div>
+   </div>
+   <div class="profile-card">
+    <div class="avatar-wrap"><img id="profileAvatar" alt="Аватар профиля" src=""/><div class="avatar-placeholder" id="avatarPlaceholder">LA</div></div>
+    <div class="profile-details"><div class="kicker">УЧАСТНИК LEONIDA ARCHIVE</div><h2 id="profileUsername">Игрок</h2><p id="profileEmail">почта</p><label class="btn secondary avatar-upload" for="avatarInput">Изменить аватар</label><input id="avatarInput" type="file" accept="image/png,image/jpeg,image/webp" hidden/><p class="avatar-help">PNG, JPG или WEBP · до 2 МБ. Аватар хранится только в этом браузере.</p></div>
+   </div>
+   <div class="profile-lower"><div class="profile-stat"><small>СТАТУС</small><strong>Участник</strong></div><div class="profile-stat"><small>КОШЕЛЁК</small><strong>0 ₽</strong><span>Демонстрационный баланс</span></div></div>
+   <button class="btn secondary" id="backHome" type="button">← Вернуться на главную</button>
+  </div>
+ </section>
+ <section id="wallet" class="wallet-section">
+  <div class="wrap">
+   <div class="section-head"><div><div class="kicker">ЛИЧНЫЙ КАБИНЕТ</div><h2>Кошелёк Leonida</h2></div><p class="sub">Регистрация и подтверждение почты нужны для доступа к профилю. Денежные пополнения пока отключены.</p></div>
+   <div class="wallet-card">
+    <div><small>ВАШ БАЛАНС</small><div class="wallet-balance" id="walletBalance">— ₽</div><p id="walletStatus">Войдите или создайте аккаунт, чтобы открыть профиль.</p></div>
+    <button class="btn primary" id="walletAction" type="button">Войти / Регистрация</button>
+   </div>
+  </div>
+ </section>
  <section id="pc-port" class="download-section">
   <div class="wrap download-panel reveal">
-   <div class="kicker">LEONIDA STORIES · VERSION 6</div>
+   <div class="kicker">LEONIDA STORIES · VERSION 8.7</div>
    <h2>(Скачать Пк порт)</h2>
    <p>Файл торрента приложен к фан-сайту. Это неофициальная ссылка и не страница Rockstar Games; проверяй источник и содержимое файла перед использованием.</p>
    <a class="btn download-btn" href="GTA-6.torrent" download="GTA-6.torrent" type="application/x-bittorrent">Скачать <span aria-hidden="true">↓</span></a>
   </div>
+
+
+ <section class="requirements-section" id="pc-requirements">
+  <div class="wrap">
+   <div class="section-head">
+    <div><div class="kicker">LEONIDA ARCHIVE · PC GUIDE</div><h2>Предполагаемые системные требования</h2><p class="sub">Ориентировочные сборки для разных настроек. Это не официальные требования Rockstar.</p></div>
+   </div>
+   <div class="requirements-grid">
+    <article class="requirement-card">
+     <div class="req-label">01 · БЮДЖЕТНАЯ СБОРКА</div><h3>Низкие настройки</h3><p class="req-target">Ориентир: 1080p · низкие настройки</p>
+     <ul><li><span>Процессор</span><b>Intel Core i5-10400F</b></li><li><span>Видеокарта</span><b>GeForce RTX 2060 6 GB</b></li><li><span>Альтернатива</span><b>Radeon RX 6600 8 GB</b></li><li><span>ОЗУ</span><b>16 GB DDR4</b></li><li><span>Накопитель</span><b>SSD, свободное место уточняется</b></li><li><span>ОС</span><b>Windows 10/11 64-bit</b></li></ul>
+    </article>
+    <article class="requirement-card featured">
+     <div class="req-label">02 · СБАЛАНСИРОВАННАЯ СБОРКА</div><h3>Средние настройки</h3><p class="req-target">Ориентир: 1080p–1440p · средние настройки</p>
+     <ul><li><span>Процессор</span><b>AMD Ryzen 7 5700X</b></li><li><span>Видеокарта</span><b>GeForce RTX 4060</b></li><li><span>Альтернатива</span><b>Radeon RX 6700 XT</b></li><li><span>ОЗУ</span><b>32 GB DDR4</b></li><li><span>Накопитель</span><b>NVMe SSD, 1 TB</b></li><li><span>ОС</span><b>Windows 11 64-bit</b></li></ul>
+    </article>
+    <article class="requirement-card">
+     <div class="req-label">03 · МОЩНАЯ СБОРКА</div><h3>Высокие настройки</h3><p class="req-target">Ориентир: 1440p · высокие настройки</p>
+     <ul><li><span>Процессор</span><b>AMD Ryzen 7 7800X3D</b></li><li><span>Видеокарта</span><b>GeForce RTX 4070 Ti SUPER</b></li><li><span>Альтернатива</span><b>Radeon RX 7900 XT</b></li><li><span>ОЗУ</span><b>32 GB DDR5</b></li><li><span>Накопитель</span><b>NVMe SSD, 2 TB</b></li><li><span>ОС</span><b>Windows 11 64-bit</b></li></ul>
+    </article>
+   </div>
+   <div class="recommended-build">
+    <div class="kicker">ВЫБОР РЕДАКЦИИ</div><h3>Сбалансированная сборка Leonida Archive</h3>
+    <div class="build-parts"><span><b>CPU</b> AMD Ryzen 7 7800X3D</span><span><b>GPU</b> NVIDIA GeForce RTX 5070</span><span><b>Материнская плата</b> B650</span><span><b>Память</b> 32 GB DDR5-6000</span><span><b>SSD</b> NVMe 2 TB</span><span><b>БП</b> Качественный 850 W</span><span><b>Охлаждение</b> Хороший башенный кулер</span></div>
+    <p>Эта конфигурация — рекомендация по балансу современных комплектующих, а не гарантия конкретного FPS в GTA VI.</p>
+   </div>
+   <div class="requirements-note"><b>Важно:</b> Rockstar Games пока не опубликовала официальные системные требования GTA VI для ПК. Все конфигурации выше — предварительные оценки Leonida Archive. Реальная производительность, требования к памяти и объём игры станут известны после официального анонса ПК-версии и независимых тестов.</div>
+  </div>
+ </section>
  </section>
 </main>
-<footer><div class="wrap footer-row"><span>© 2026 · LEONIDA STORIES — фан-проект · версия 6</span><span>Создано с любовью к миру GTA VI</span></div></footer>
-<script src="script.js" defer></script>
+<footer><div class="wrap footer-row"><span>© 2026 · LEONIDA STORIES — фан-проект · версия 8.7</span><span>Создано с любовью к миру GTA VI</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>\n<script src="config.js" defer></script>\n<script src="script.js" defer></script>
+<div class="auth-overlay" id="authOverlay" hidden>
+ <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <button class="auth-close" id="authClose" aria-label="Закрыть">×</button>
+  <div class="kicker">LEONIDA ARCHIVE · ACCOUNT</div>
+  <h2 id="authTitle">Создать аккаунт</h2>
+  <p class="auth-hint" id="authHint">Введите почту, пароль и придумайте логин.</p>
+  <form id="authForm">
+   <label for="authEmail">Электронная почта</label><input id="authEmail" type="email" autocomplete="email" required placeholder="name@example.com">
+   <p class="email-warning" id="emailWarning" hidden>Вход недоступен: используйте Gmail, Mail.ru, Яндекс, Outlook, Yahoo или iCloud.</p>
+   <label for="authPassword">Пароль</label><input id="authPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Минимум 8 символов">
+   <div id="usernameField"><label for="authUsername">Логин</label><input id="authUsername" type="text" autocomplete="username" minlength="3" maxlength="24" placeholder="Ваш логин"></div>
+   <button class="btn primary auth-submit" id="authSubmit" type="submit">Зарегистрироваться</button>
+  </form>
+
+  <div class="auth-switch"><button id="authMode" type="button">Уже есть аккаунт? Войти</button></div>
+  <p class="auth-message" id="authMessage" role="status"></p>
+  <button class="auth-logout" id="authLogout" type="button" hidden>Выйти из аккаунта</button>
+ </section>
+</div>
 </body></html>

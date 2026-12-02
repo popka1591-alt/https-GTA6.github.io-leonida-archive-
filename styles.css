@@ -89,3 +89,43 @@ footer{padding:35px 0 50px;border-top:1px solid var(--line);color:var(--muted);f
 .download-btn{margin-top:25px;min-width:190px;gap:13px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(120deg,#ee9ba5,#e8b39e);color:#17151a;box-shadow:0 14px 38px rgba(238,155,165,.22);font-size:14px}
 .download-btn span{font-size:18px;line-height:1}
 .download-btn:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+
+.nav-actions{display:flex;align-items:center;gap:10px}.account-btn{border:1px solid var(--line);background:transparent;color:var(--text);padding:11px 15px;border-radius:999px;font:inherit;cursor:pointer}
+.wallet-section{padding:72px 0}.wallet-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,rgba(242,139,116,.12),rgba(255,255,255,.025))}
+.wallet-card small{letter-spacing:.16em;color:var(--muted)}.wallet-balance{font-size:clamp(32px,6vw,52px);font-weight:800;margin:8px 0}.wallet-card p{color:var(--muted);margin:0}
+.auth-overlay{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.78);display:grid;place-items:center;padding:18px}.auth-overlay[hidden]{display:none}.auth-modal{position:relative;width:min(100%,440px);max-height:90vh;overflow:auto;background:#17181e;border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:30px;color:#fff;box-shadow:0 24px 80px #0009}.auth-modal h2{margin:12px 0}.auth-hint,.auth-message{color:#b9bac4;line-height:1.5}.auth-modal label{display:block;margin:15px 0 7px}.auth-modal input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #444650;background:#101116;color:#fff;font:inherit;box-sizing:border-box}.auth-submit{width:100%;margin-top:20px}.auth-close{position:absolute;right:16px;top:12px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}.auth-switch{text-align:center;margin-top:18px}.auth-switch button,.auth-logout{background:none;border:0;color:#f1a28b;text-decoration:underline;cursor:pointer;font:inherit}.auth-logout{display:block;margin:15px auto 0}.auth-message{overflow-wrap:anywhere}
+@media(max-width:650px){.nav-actions{gap:6px}.account-btn{padding:9px 10px;font-size:12px}.wallet-card{align-items:flex-start;flex-direction:column}.auth-modal{padding:24px 20px}}
+
+.email-warning{color:#ff6b6b;font-size:12px;line-height:1.4;margin:7px 0 0}.auth-modal input:invalid:focus{outline-color:#ff6b6b}
+
+/* Version 8.5 — player profile */
+.profile-page{padding:36px 0 80px;min-height:70vh}.profile-banner{height:clamp(210px,34vw,340px);position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.13);background-image:linear-gradient(90deg,rgba(8,10,16,.82),rgba(8,10,16,.12)),url('https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_landscape.0c6p5do~-8~7..jpg?akim=1&imdensity=1&imwidth=1600');background-size:cover;background-position:center 42%}.profile-banner-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,11,16,.72),transparent 70%)}.profile-banner-title{position:absolute;left:clamp(22px,5vw,54px);bottom:28px}.profile-banner-title h2{font-size:clamp(32px,5vw,54px);margin:8px 0}.profile-banner-title p{color:#e0dce0;margin:0}.profile-card{display:flex;align-items:center;gap:26px;position:relative;margin:-48px 26px 28px;padding:22px 26px;background:#17181e;border:1px solid rgba(255,255,255,.13);border-radius:20px;max-width:720px;box-shadow:0 18px 45px #0006}.avatar-wrap{width:116px;height:116px;flex:0 0 116px;border-radius:50%;overflow:hidden;border:4px solid #17181e;background:linear-gradient(135deg,#ef9ba5,#d98c72);display:grid;place-items:center;position:relative}.avatar-wrap img{width:100%;height:100%;object-fit:cover;display:none}.avatar-placeholder{font-size:34px;font-weight:900;color:#17151a}.profile-details h2{margin:5px 0;font-size:26px}.profile-details p{color:var(--muted);margin:5px 0 12px}.avatar-upload{display:inline-flex;cursor:pointer}.avatar-help{font-size:11px!important;margin-top:9px!important}.profile-lower{display:flex;gap:14px;margin:0 26px 26px;flex-wrap:wrap}.profile-stat{padding:18px 22px;min-width:170px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.035);display:flex;flex-direction:column;gap:6px}.profile-stat small{color:var(--muted);letter-spacing:.12em}.profile-stat strong{font-size:22px}.profile-stat span{font-size:11px;color:var(--muted)}#backHome{margin-left:26px}
+@media(max-width:600px){.profile-card{margin:-35px 12px 22px;padding:18px;gap:15px;align-items:flex-start}.avatar-wrap{width:82px;height:82px;flex-basis:82px}.profile-details h2{font-size:21px}.profile-lower{margin:0 12px 22px}.profile-banner{border-radius:17px}#backHome{margin-left:12px}}
+
+/* V8.6: isolate profile view; keep the profile's own banner, hide homepage hero/banner */
+body.profile-view main > section:not(#profilePage){display:none!important}
+body.profile-view #profilePage{display:block!important}
+
+/* V8.7 — estimated PC requirements */
+.requirements-section{padding:58px 0 82px;background:linear-gradient(180deg,rgba(241,138,154,.035),transparent)}
+.requirements-section .section-head{align-items:start}
+.requirements-section .sub{max-width:720px;margin:12px 0 0}
+.requirements-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:28px}
+.requirement-card{background:linear-gradient(155deg,#20212a,#17181f);border:1px solid var(--line);border-radius:20px;padding:23px 20px;box-shadow:0 16px 40px #0003}
+.requirement-card.featured{border-color:rgba(241,138,154,.55);box-shadow:0 16px 42px rgba(241,138,154,.09)}
+.req-label{font-size:9px;letter-spacing:.16em;color:var(--pink);font-weight:850}
+.requirement-card h3,.recommended-build h3{font-size:22px;line-height:1.2;margin:10px 0 7px}
+.req-target{font-size:12px;color:var(--muted);min-height:38px;margin:0 0 14px}
+.requirement-card ul{list-style:none;padding:0;margin:0}
+.requirement-card li{padding:10px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.requirement-card li span{font-size:10px;color:var(--muted)}
+.requirement-card li b{font-size:13px;font-weight:700}
+.recommended-build{margin-top:22px;padding:25px;border:1px solid rgba(242,185,159,.35);border-radius:20px;background:linear-gradient(110deg,rgba(241,138,154,.10),rgba(139,185,201,.06))}
+.build-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.build-parts span{padding:11px 13px;border-radius:11px;background:rgba(0,0,0,.2);font-size:12px;color:#ded9dc}
+.build-parts b{display:block;color:var(--peach);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.recommended-build>p{font-size:12px;color:var(--muted);margin-bottom:0}
+.requirements-note{margin-top:16px;padding:15px 18px;border-left:3px solid var(--pink);border-radius:0 12px 12px 0;background:rgba(255,255,255,.045);font-size:12px;color:#c5c1c3}
+.requirements-note b{color:var(--ink)}
+@media(max-width:900px){.requirements-grid{grid-template-columns:1fr 1fr}.requirement-card:last-child{grid-column:1/-1}}
+@media(max-width:600px){.requirements-section{padding:42px 0 58px}.requirements-grid{grid-template-columns:1fr}.requirement-card:last-child{grid-column:auto}.requirement-card{padding:20px}.build-parts{grid-template-columns:1fr}.recommended-build{padding:20px}}
